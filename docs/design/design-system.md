@@ -52,7 +52,7 @@ Every status has a strong value and a `-soft` background. Badges use `bg-{x}-sof
 
 ## 2. Typography
 
-**Plus Jakarta Sans** (400–800) for every role, loaded via Bunny Fonts in [vite.config.ts](../../vite.config.ts). `font-display` is an alias of the same family. Use sentence case for headings; the condensed lettering lives in the logo file only.
+**Plus Jakarta Sans** (400–800) for every role in the app, loaded via Bunny Fonts in [vite.config.ts](../../vite.config.ts). `font-display` is **Bricolage Grotesque** (700–800), used only for the headings on the public homepage. Use sentence case for headings; the condensed lettering lives in the logo file only.
 
 | Role          | Size / line height                  | Weight |
 | ------------- | ----------------------------------- | ------ |

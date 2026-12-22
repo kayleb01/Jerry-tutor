@@ -36,7 +36,27 @@ export type IconName =
     | 'download'
     | 'bulb'
     | 'card'
-    | 'lock';
+    | 'lock'
+    | 'graduation'
+    | 'heart'
+    | 'star'
+    | 'calendar'
+    | 'video'
+    | 'file'
+    | 'globe'
+    | 'music'
+    | 'flask'
+    | 'code'
+    | 'mic'
+    | 'chess'
+    | 'piano'
+    | 'pen'
+    | 'chip'
+    | 'play'
+    | 'chevron-down'
+    | 'mail'
+    | 'phone'
+    | 'map-pin';
 
 const paths: Record<IconName, ReactNode> = {
     dashboard: (
@@ -196,6 +216,94 @@ const paths: Record<IconName, ReactNode> = {
     ),
     sparkle: (
         <path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18" />
+    ),
+    graduation: (
+        <>
+            <path d="m2 9 10-5 10 5-10 5L2 9Z" />
+            <path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6" />
+        </>
+    ),
+    heart: (
+        <path d="M12 20s-7.5-4.6-9.2-9.1C1.7 7.8 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.3 3.3 4.2 6.4C19.5 15.4 12 20 12 20Z" />
+    ),
+    star: (
+        <path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z" />
+    ),
+    calendar: (
+        <>
+            <rect x="3" y="5" width="18" height="16" rx="2" />
+            <path d="M3 10h18M8 3v4M16 3v4" />
+        </>
+    ),
+    video: (
+        <>
+            <rect x="2.5" y="6" width="13" height="12" rx="2" />
+            <path d="m15.5 10.5 6-3.5v10l-6-3.5" />
+        </>
+    ),
+    file: (
+        <>
+            <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" />
+            <path d="M14 3v5h5M9 13h6M9 17h6" />
+        </>
+    ),
+    globe: (
+        <>
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z" />
+        </>
+    ),
+    music: (
+        <>
+            <path d="M9 18V5l12-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="18" cy="16" r="3" />
+        </>
+    ),
+    flask: (
+        <path d="M9 3h6M10 3v6.5L4.6 18.3A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.7L14 9.5V3M7.5 14h9" />
+    ),
+    code: <path d="m8 7-5 5 5 5M16 7l5 5-5 5" />,
+    mic: (
+        <>
+            <rect x="9" y="3" width="6" height="11" rx="3" />
+            <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
+        </>
+    ),
+    chess: (
+        <path d="M9 4h6M12 2v4M9.5 8h5l-1 4h-3l-1-4ZM10.5 12 9 18h6l-1.5-6M7 21h10M8 18h8" />
+    ),
+    piano: (
+        <>
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M8 5v8M12 5v8M16 5v8M3 13h18" />
+        </>
+    ),
+    pen: (
+        <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4L16.5 3.5ZM14 6l3 3" />
+    ),
+    chip: (
+        <>
+            <rect x="6" y="6" width="12" height="12" rx="2" />
+            <path d="M10 10h4v4h-4zM9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4" />
+        </>
+    ),
+    play: <path d="M7 4.5v15l12-7.5-12-7.5Z" />,
+    'chevron-down': <path d="m6 9 6 6 6-6" />,
+    mail: (
+        <>
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+        </>
+    ),
+    phone: (
+        <path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" />
+    ),
+    'map-pin': (
+        <>
+            <path d="M12 21s-7-5.6-7-11.5a7 7 0 0 1 14 0C19 15.4 12 21 12 21Z" />
+            <circle cx="12" cy="9.5" r="2.5" />
+        </>
     ),
 };
 
