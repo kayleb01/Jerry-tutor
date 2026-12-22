@@ -16,7 +16,7 @@
         'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system,
         'Segoe UI', sans-serif;
     --font-display:
-        'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system,
+        'Bricolage Grotesque', 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system,
         'Segoe UI', sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 
@@ -389,4 +389,58 @@
     background-position: right 0.875rem center;
     background-repeat: no-repeat;
     background-size: 1rem;
+}
+
+/*
+ * Scroll reveal for marketing pages (see resources/js/lib/use-reveal.ts). The hidden starting
+ * state only applies under .reveal-ready, which the hook adds when motion is allowed, so the
+ * content is never hidden without JavaScript. Unlayered so it wins over transition utilities.
+ */
+.reveal-ready [data-reveal],
+.reveal-ready [data-reveal-stagger] > * {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+    transition:
+        opacity 0.7s cubic-bezier(0.22, 0.61, 0.36, 1),
+        transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-ready [data-reveal='left'] {
+    transform: translate3d(-40px, 0, 0);
+}
+
+.reveal-ready [data-reveal='right'] {
+    transform: translate3d(40px, 0, 0);
+}
+
+.reveal-ready [data-reveal='zoom'] {
+    transform: scale(0.94);
+}
+
+.reveal-ready [data-reveal][data-revealed],
+.reveal-ready [data-reveal-stagger] > [data-revealed] {
+    opacity: 1;
+    transform: none;
+}
+
+/* Slow drift for decorative background shapes. */
+@keyframes drift {
+    0%,
+    100% {
+        transform: translate3d(0, 0, 0);
+    }
+    50% {
+        transform: translate3d(-14px, 18px, 0);
+    }
+}
+
+@utility animate-drift {
+    animation: drift 12s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-drift {
+        animation: none;
+    }
 }
